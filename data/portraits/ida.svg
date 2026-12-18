@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 88 88">
+<defs><clipPath id="frame"><rect x="1" y="1" width="86" height="86" rx="19"/></clipPath>
+<pattern id="paper" width="5" height="7" patternUnits="userSpaceOnUse"><path d="M0 1h1m2 4h1" stroke="#fff1ca" stroke-opacity=".18"/></pattern></defs>
+<g clip-path="url(#frame)">
+<rect width="88" height="88" fill="#577181"/><circle cx="44" cy="36" r="27" fill="#c9a56c" opacity=".23"/>
+<path d="M-1 72Q22 62 18 38M89 77Q75 63 68 49m-1 25q6 1 9-8" fill="none" stroke="#f2cf97" stroke-width="1.6" opacity=".35"/>
+<path d="M33 57h21v14L43 74l-10-6Z" fill="#cf9a75" stroke="#48382f" stroke-width="1.5"/>
+<path d="M23 76l14-11 7 12 9-12 14 10 2 16H19Z" fill="#6c5749" stroke="#48382f" stroke-width="1.8"/>
+<path d="M24 32Q29 21 44 21Q58 21 62 34l-1 10q6-3 5 4-1 6-7 7-4 10-15 11-11-1-16-11-5 0-6-6-1-6 4-5Z" fill="#cf9a75" stroke="#48382f" stroke-width="1.6"/>
+<path d="M18 47Q13 26 22 20Q31 9 47 16Q63 18 67 32L60 45L54 28Q39 36 27 28L23 44Z" fill="#d6c0ab" stroke="#48382f" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 42l3-2h8l2 6-9 2-4-3Zm17 3 3-5h7l4 2-4 6h-7Z" fill="none" stroke="#47342e" stroke-width="1.7" stroke-linecap="round"/>
+<path d="M44 45l-2 6 4 .5m-8 6q6 3 11-1" fill="none" stroke="#7e5947" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M41 44h5M24 42l4 1m31 0 5-2" stroke="#f2d393" stroke-width="1.5"/><circle cx="43" cy="78" r="3" fill="#e6c489"/>
+<rect width="88" height="88" fill="url(#paper)"/>
+</g><rect x="1" y="1" width="86" height="86" rx="19" stroke="#deb589" stroke-width="2" fill="none"/>
+</svg>
